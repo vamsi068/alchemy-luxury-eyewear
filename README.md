@@ -1,17 +1,24 @@
-# alchemy_luxury_eyewear
+# Alchemy Luxury Eyewear
 
-A new Flutter project.
+Luxury eyewear e-commerce storefront & complimentary eye test booking platform built with **Flutter** and **Supabase**.
 
-## Getting Started
+- **Live Website (GitHub Pages):** https://vamsi068.github.io/alchemy-luxury-eyewear/
 
-This project is a starting point for a Flutter application.
+## Features
+- **Unified Header & Footer** across all 7 screens (Top Utility Bar, Luxury Navigation Bar with Search, Wishlist & live Cart badge, 4-column Footer).
+- **7 Complete Pages:** Home, Collections (with Sunglasses/Eyeglasses filters), Product Detail, Brands, About Us, Contact & Book Eye Test, and Cart & Checkout.
+- **Supabase Backend:** Powered by Supabase PostgREST (`categories`, `brands`, `products`, `coupons`, `reviews`, `cart_items`, `wishlist_items`, `orders`, `order_items`, `eye_test_bookings`).
 
-A few resources to get you started if this is your first Flutter project:
+## Supabase Setup
+1. Open your Supabase Dashboard → **SQL Editor**.
+2. Paste and run [`supabase/schema.sql`](supabase/schema.sql).
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Local Development
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## GitHub Pages Deployment
+- Automatic deployment workflow is configured in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml).
+- Pre-built web output is also available in `docs/` (`--base-href "/alchemy-luxury-eyewear/"`).
